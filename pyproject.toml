@@ -1,6 +1,6 @@
 [project]
 name = "dst-transition-predictor"
-version = "0.1.0"
+version = "0.1.1"
 description = "Returns the exact dates and times a timezone enters or leaves DST in a year."
 requires-python = ">=3.10"
 dependencies = []
